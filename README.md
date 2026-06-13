@@ -73,13 +73,9 @@ This project uses Local Storage for educational and demonstration purposes only.
 
 ## 🔧 Installation
 
-1. Clone the repository:
+Copy and run the link below
 
-git clone https://github.com/your-username/login-signup-authentication.git
-
-2. Open the project folder.
-
-3. Run login.html in your browser.
+https://manuel-246.github.io/registerationpages/signup
 
 ## 📄 License
 
